@@ -1,16 +1,7 @@
 class Solution {
-  public boolean isPalindrome(int x) {
-    if (x < 0)
-      return false;
-
-    int reversed = 0;
-    int y = x;
-
-    while (y > 0) {
-      reversed = reversed * 10 + y % 10;
-      y /= 10;
+    public boolean isPalindrome(int x) {
+        String original = Integer.toString(x);
+        String reversed = new StringBuilder(original).reverse().toString();
+        return original.equals(reversed);
     }
-
-    return reversed == x;
-  }
 }
