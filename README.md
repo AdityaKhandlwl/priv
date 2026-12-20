@@ -61,6 +61,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/AdityaKhandlwl/priv/tree/master/0023-merge-k-sorted-lists) |
+| [0061-rotate-list](https://github.com/AdityaKhandlwl/priv/tree/master/0061-rotate-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/AdityaKhandlwl/priv/tree/master/2487-remove-nodes-from-linked-list) |
 ## Heap (Priority Queue)
 |  |
@@ -99,6 +100,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/AdityaKhandlwl/priv/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/AdityaKhandlwl/priv/tree/master/0042-trapping-rain-water) |
+| [0061-rotate-list](https://github.com/AdityaKhandlwl/priv/tree/master/0061-rotate-list) |
 | [0125-valid-palindrome](https://github.com/AdityaKhandlwl/priv/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/AdityaKhandlwl/priv/tree/master/0344-reverse-string) |
 | [0986-interval-list-intersections](https://github.com/AdityaKhandlwl/priv/tree/master/0986-interval-list-intersections) |
