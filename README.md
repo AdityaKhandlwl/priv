@@ -113,6 +113,7 @@
 | [0125-valid-palindrome](https://github.com/AdityaKhandlwl/priv/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/AdityaKhandlwl/priv/tree/master/0344-reverse-string) |
 | [3794-reverse-string-prefix](https://github.com/AdityaKhandlwl/priv/tree/master/3794-reverse-string-prefix) |
+| [3894-traffic-signal-color](https://github.com/AdityaKhandlwl/priv/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -149,6 +150,7 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/AdityaKhandlwl/priv/tree/master/0054-spiral-matrix) |
 | [0946-validate-stack-sequences](https://github.com/AdityaKhandlwl/priv/tree/master/0946-validate-stack-sequences) |
+| [3894-traffic-signal-color](https://github.com/AdityaKhandlwl/priv/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
 | ------- |
@@ -177,4 +179,5 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/AdityaKhandlwl/priv/tree/master/0009-palindrome-number) |
+| [3894-traffic-signal-color](https://github.com/AdityaKhandlwl/priv/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
