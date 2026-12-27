@@ -22,6 +22,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/AdityaKhandlwl/priv/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0986-interval-list-intersections](https://github.com/AdityaKhandlwl/priv/tree/master/0986-interval-list-intersections) |
 | [1856-maximum-subarray-min-product](https://github.com/AdityaKhandlwl/priv/tree/master/1856-maximum-subarray-min-product) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AdityaKhandlwl/priv/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/AdityaKhandlwl/priv/tree/master/3364-minimum-positive-sum-subarray) |
 ## Sliding Window
 |  |
@@ -104,6 +105,7 @@
 | [0125-valid-palindrome](https://github.com/AdityaKhandlwl/priv/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/AdityaKhandlwl/priv/tree/master/0344-reverse-string) |
 | [0986-interval-list-intersections](https://github.com/AdityaKhandlwl/priv/tree/master/0986-interval-list-intersections) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AdityaKhandlwl/priv/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3794-reverse-string-prefix](https://github.com/AdityaKhandlwl/priv/tree/master/3794-reverse-string-prefix) |
 ## String
 |  |
@@ -112,6 +114,7 @@
 | [0020-valid-parentheses](https://github.com/AdityaKhandlwl/priv/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/AdityaKhandlwl/priv/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/AdityaKhandlwl/priv/tree/master/0344-reverse-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AdityaKhandlwl/priv/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3794-reverse-string-prefix](https://github.com/AdityaKhandlwl/priv/tree/master/3794-reverse-string-prefix) |
 | [3894-traffic-signal-color](https://github.com/AdityaKhandlwl/priv/tree/master/3894-traffic-signal-color) |
 ## Hash Table
