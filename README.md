@@ -169,6 +169,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/AdityaKhandlwl/priv/tree/master/0050-powx-n) |
 | [2487-remove-nodes-from-linked-list](https://github.com/AdityaKhandlwl/priv/tree/master/2487-remove-nodes-from-linked-list) |
 ## Binary Search
 |  |
@@ -182,5 +183,6 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/AdityaKhandlwl/priv/tree/master/0009-palindrome-number) |
+| [0050-powx-n](https://github.com/AdityaKhandlwl/priv/tree/master/0050-powx-n) |
 | [3894-traffic-signal-color](https://github.com/AdityaKhandlwl/priv/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
