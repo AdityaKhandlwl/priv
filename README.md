@@ -49,6 +49,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/AdityaKhandlwl/priv/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/AdityaKhandlwl/priv/tree/master/0042-trapping-rain-water) |
 | [0435-non-overlapping-intervals](https://github.com/AdityaKhandlwl/priv/tree/master/0435-non-overlapping-intervals) |
 | [0918-maximum-sum-circular-subarray](https://github.com/AdityaKhandlwl/priv/tree/master/0918-maximum-sum-circular-subarray) |
@@ -101,6 +102,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/AdityaKhandlwl/priv/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/AdityaKhandlwl/priv/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AdityaKhandlwl/priv/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/AdityaKhandlwl/priv/tree/master/0031-next-permutation) |
@@ -115,6 +117,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AdityaKhandlwl/priv/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/AdityaKhandlwl/priv/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/AdityaKhandlwl/priv/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/AdityaKhandlwl/priv/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/AdityaKhandlwl/priv/tree/master/0344-reverse-string) |
@@ -189,4 +192,8 @@
 | [0009-palindrome-number](https://github.com/AdityaKhandlwl/priv/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/AdityaKhandlwl/priv/tree/master/0050-powx-n) |
 | [3894-traffic-signal-color](https://github.com/AdityaKhandlwl/priv/tree/master/3894-traffic-signal-color) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/AdityaKhandlwl/priv/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
