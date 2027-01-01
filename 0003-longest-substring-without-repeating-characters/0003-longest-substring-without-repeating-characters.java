@@ -3,18 +3,15 @@ class Solution {
         int ws = 0;
         int we = 0;
         int n = s.length();
-        HashSet<Character> set = new HashSet<>();
+        HashMap<Character, Integer> map = new HashMap<>();
         int maxLen = Integer.MIN_VALUE;
-
+ 
         while (we < n) {
             char ch = s.charAt(we);
-            if(set.contains(ch)) {
-                while(ws < we && set.contains(ch)) {
-                    set.remove(s.charAt(ws));
-                    ws++;
-                } 
+            if(map.containsKey(ch) && map.get(ch) >= ws) {
+                ws = map.get(ch)+1;
             }
-            set.add(ch);
+            map.put(ch, we);
             maxLen = Math.max(maxLen, we-ws+1);
             we++;
         }
