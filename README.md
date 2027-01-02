@@ -8,6 +8,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AdityaKhandlwl/priv/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/AdityaKhandlwl/priv/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/AdityaKhandlwl/priv/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/AdityaKhandlwl/priv/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/AdityaKhandlwl/priv/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/AdityaKhandlwl/priv/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/AdityaKhandlwl/priv/tree/master/0057-insert-interval) |
@@ -45,12 +46,14 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/AdityaKhandlwl/priv/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/AdityaKhandlwl/priv/tree/master/0053-maximum-subarray) |
 | [0918-maximum-sum-circular-subarray](https://github.com/AdityaKhandlwl/priv/tree/master/0918-maximum-sum-circular-subarray) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AdityaKhandlwl/priv/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/AdityaKhandlwl/priv/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/AdityaKhandlwl/priv/tree/master/0053-maximum-subarray) |
 | [0435-non-overlapping-intervals](https://github.com/AdityaKhandlwl/priv/tree/master/0435-non-overlapping-intervals) |
 | [0918-maximum-sum-circular-subarray](https://github.com/AdityaKhandlwl/priv/tree/master/0918-maximum-sum-circular-subarray) |
 ## Queue
